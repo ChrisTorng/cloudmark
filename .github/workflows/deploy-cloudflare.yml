@@ -12,6 +12,8 @@ concurrency:
 
 jobs:
   deploy:
+    # CloudMark is temporarily decommissioned; remove this guard to re-enable deployment.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
